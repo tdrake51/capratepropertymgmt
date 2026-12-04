@@ -604,7 +604,10 @@ function notFound(meta) {
 
 // Old addresses that are linked from flyers and Facebook: keep them working.
 function redirect(to) {
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="${SITE}${to}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${to}"></head><body><p>This page moved to <a href="${to}">${SITE}${to}</a>.</p><script>location.replace(${JSON.stringify(to)} + location.hash)</script></body></html>`;
+  // Noindexed redirect stub (the real 301 is in _redirects, server-side). No canonical tag:
+  // a noindexed page that points its canonical at a different URL sends Google a mixed signal
+  // and shows up as "alternate/duplicate canonical" in Coverage. noindex + 301 is enough.
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${to}"></head><body><p>This page moved to <a href="${to}">${SITE}${to}</a>.</p><script>location.replace(${JSON.stringify(to)} + location.hash)</script></body></html>`;
 }
 
 // ---------------------------------------------------------------- write ---

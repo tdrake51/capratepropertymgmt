@@ -48,6 +48,15 @@ export const PAGES = [
 
 <h2>Finding Section 8 rentals in Baltimore</h2>
 <p>Voucher-friendly homes in Baltimore turn over week to week, so the best approach is to check current availability often and act quickly when something fits. Our <a href="/#homes">available homes</a> list is updated as units come and go, and you can also filter by <a href="/#homes">neighborhood</a> to focus your search where you want to live. For a plain-language walk through choosing an area, see our <a href="/baltimore-neighborhoods-for-voucher-holders.html">Baltimore neighborhood guide for voucher holders</a>.</p>
+
+<h2>Helpful guides</h2>
+<p>New to renting with a voucher, or want to know what comes next? These walk through each step:</p>
+<ul class="checks">
+  <li><a href="/voucher-guide.html">The voucher holder's guide</a> covers the whole process from start to finish.</li>
+  <li><a href="/rfta-process-baltimore.html">The RFTA guide</a> explains the Request for Tenancy Approval that starts the approval.</li>
+  <li><a href="/section-8-inspection-baltimore.html">The inspection prep guide</a> covers what the inspection checks under the new NSPIRE standard.</li>
+  <li><a href="/section-8-move-in-process-baltimore.html">The move-in process guide</a> runs through rent review, inspection, lease, and move-in day.</li>
+</ul>
 `,
   faq: [
     ["Do you accept Section 8 in Baltimore City?", "Yes. Caprate accepts Housing Choice Vouchers (Section 8) on every home we list in Baltimore City, with no extra fees for voucher holders."],
@@ -95,6 +104,15 @@ export const PAGES = [
   <div><strong>National Call Center for Homeless Veterans</strong><span>24 hours a day · <a href="tel:18774243838">877-424-3838</a></span></div>
   <div><strong>Veterans Crisis Line</strong><span>Call <a href="tel:988">988</a>, then press 1, or text 838255</span></div>
 </div>
+
+<h2>Helpful guides</h2>
+<p>Whether you are a veteran searching or a case manager helping one, these walk through each step:</p>
+<ul class="checks">
+  <li><a href="/voucher-guide.html">The voucher holder's guide</a> covers the whole process from start to finish.</li>
+  <li><a href="/rfta-process-baltimore.html">The RFTA guide</a> explains the Request for Tenancy Approval that starts the approval.</li>
+  <li><a href="/section-8-inspection-baltimore.html">The inspection prep guide</a> covers what the inspection checks under the new NSPIRE standard.</li>
+  <li><a href="/section-8-move-in-process-baltimore.html">The move-in process guide</a> runs through rent review, inspection, lease, and move-in day.</li>
+</ul>
 `,
   faq: [
     ["Do you accept HUD-VASH vouchers in Baltimore?", "Yes. Caprate accepts HUD-VASH vouchers on every home we list in Baltimore City, with no extra fees."],
