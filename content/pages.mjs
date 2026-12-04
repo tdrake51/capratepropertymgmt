@@ -199,7 +199,7 @@ PAGES.push({
 <p>If the rent doesn't work under these rules, the housing authority will tell you and the landlord. Sometimes the rent can be adjusted; other times you'll keep looking, with the time left on your voucher.</p>
 
 <h2>Step 4: The inspection</h2>
-<p>Every home rented with a voucher must pass a health-and-safety inspection before the housing authority can pay its share. The housing authority schedules it with the landlord. Our <a href="/voucher-guide.html#inspection">voucher guide</a> lists what inspectors check, from heat and hot water to smoke and carbon-monoxide detectors.</p>
+<p>Every home rented with a voucher must pass a health-and-safety inspection before the housing authority can pay its share. The housing authority schedules it with the landlord. Our <a href="/section-8-inspection-baltimore.html">inspection prep guide</a> explains what inspectors check under the new NSPIRE standard, what fails most often, and how to keep it from slowing your move-in.</p>
 <p><strong>If something fails,</strong> it isn't the end of the process. The landlord is told what needs repair, makes the repairs, and the home is re-checked. Serious hazards must be fixed quickly. At Caprate, we schedule any flagged repairs right away and coordinate the re-inspection.</p>
 
 <h2>Step 5: Sign the lease and the HAP contract</h2>
@@ -302,6 +302,71 @@ PAGES.push({
     ["How long does RFTA approval take in Baltimore?", "There is no fixed timeline. It depends on how quickly both sides complete the form, the housing authority's review and inspection schedule, and whether any repairs are needed. Returning paperwork quickly is the best way to speed it up."],
     ["Does submitting the RFTA pause my voucher clock?", "Yes. HUD rules require the housing authority to suspend the time left on your voucher from the day the RFTA is submitted until it gives you a written decision."],
     ["What happens after the RFTA is approved?", "The housing authority reviews the rent, inspects the home, and then the lease and the HAP contract are signed. Once those signatures are done, you can move in. See our Section 8 move-in process guide for the full sequence."],
+  ],
+});
+
+// ---- Guide: preparing for the Section 8 / NSPIRE inspection ----
+PAGES.push({
+  slug: "section-8-inspection-baltimore",
+  nav: "Inspection prep",
+  title: "How to Prepare for Your Section 8 Inspection in Baltimore (NSPIRE) | Caprate",
+  h1: "How to prepare for your Section 8 inspection in Baltimore",
+  description: "What the Section 8 inspection checks under the new NSPIRE standard, the items that fail most often, who fixes what, and how to keep a passed inspection moving to move-in day in Baltimore City.",
+  kicker: "Getting to a pass",
+  lede: "Every home rented with a voucher has to pass a health-and-safety inspection before the housing authority pays its share. Here is what the inspection covers, what tends to fail, and how to keep it from slowing your move-in.",
+  body: `
+<p>If you are renting with a Housing Choice Voucher (Section 8) or a HUD-VASH voucher, the inspection is one of the last steps before you get the keys. It worries a lot of people, but it does not need to. The inspection is not a test of how new or stylish a home is, and it is not a judgment of you as a tenant. It checks one thing: that the home is decent, safe, and sanitary. Here is how it works and how to be ready.</p>
+
+<h2>A change worth knowing about: HQS is becoming NSPIRE</h2>
+<p>HUD is replacing its older inspection standard, called HQS, with a newer one called <strong>NSPIRE</strong> (National Standards for the Physical Inspection of Real Estate). For you as a renter, the goal is the same: a safe, working home. NSPIRE puts more weight on the things that actually keep people safe, especially working smoke and carbon-monoxide detectors, electrical safety, and anything that could cause a fall or a fire. The practical takeaway is simple: the safety basics matter most, and a landlord who keeps homes in good repair has little to worry about.</p>
+
+<h2>What the inspection checks</h2>
+<p>Inspectors look at the parts of a home that affect health and safety. In plain terms, they check that:</p>
+<ul class="checks">
+  <li>Heat works and can keep the home warm, hot water works, and the electricity is safe.</li>
+  <li>Smoke detectors are present on every level and near the bedrooms, and a carbon-monoxide detector is present when the home has gas heat, a gas appliance, or an attached garage.</li>
+  <li>Windows and doors open, close, and lock, and bedrooms have a way out.</li>
+  <li>The stove and refrigerator work, and sinks, tubs, and toilets work without leaks.</li>
+  <li>Outlets and switches have covers and are wired safely, with GFCI protection near water.</li>
+  <li>There are no serious hazards: exposed wiring, major leaks, mold, pests, trip hazards, or, in older homes, peeling paint.</li>
+</ul>
+
+<h2>The items that fail most often</h2>
+<p>Most failed inspections come down to a short list of small, fixable things. Knowing them helps you spot a home that is likely to pass, and helps a good landlord stay ready:</p>
+<ul class="checks">
+  <li>Missing or dead smoke or carbon-monoxide detectors, or detectors in the wrong spots.</li>
+  <li>Missing outlet or switch covers, or missing GFCI protection near a sink or tub.</li>
+  <li>Windows that will not open, close, or lock, or torn screens.</li>
+  <li>Leaking or dripping sinks, tubs, or a toilet that is loose or will not flush right.</li>
+  <li>A stove burner or oven that does not work.</li>
+  <li>Peeling or chipping paint in homes built before 1978, especially where young children live.</li>
+  <li>Trip hazards, loose handrails on steps, or holes in walls.</li>
+</ul>
+<p>None of these are hard to fix. They are just easy to overlook, which is why they show up again and again.</p>
+
+<h2>Who fixes what</h2>
+<p>This is the part that takes the pressure off: <strong>you do not repair anything.</strong> Making the home pass is the landlord's job. If an item does not pass, the housing authority tells the landlord exactly what to fix, the landlord makes the repair, and the home is re-checked. A failed item is routine and almost never means losing the home. Your job is simply to report anything that needs attention and to let the inspector in when the time comes.</p>
+
+<h2>How to keep the inspection from slowing you down</h2>
+<ol class="steps">
+  <li><strong>Pick a home that is already in good shape.</strong> A renovated, well-kept home passes the first time. If something looks off during a showing, mention it.</li>
+  <li><strong>Choose a responsive landlord.</strong> The single biggest cause of delay is a landlord who is slow to make a small repair or slow to schedule the re-check. A landlord who keeps homes inspection-ready and moves fast is worth a lot here.</li>
+  <li><strong>Report issues early.</strong> If you spot something before the inspection, tell the landlord so it is fixed before the inspector arrives, not after.</li>
+  <li><strong>Be available for the visit.</strong> A voucher inspection is usually quick, often 15 to 30 minutes. Being reachable to let the inspector in keeps things on schedule.</li>
+</ol>
+
+<h2>What happens after it passes</h2>
+<p>Once the home passes and the rent is approved, you are nearly done: the lease and the Housing Assistance Payments (HAP) contract are signed, and then you can move in. For the full sequence from a passed inspection to move-in day, see our <a href="/section-8-move-in-process-baltimore.html">Section 8 move-in process guide</a>, and for the paperwork that starts it all, the <a href="/rfta-process-baltimore.html">RFTA process guide</a>.</p>
+
+<p>Looking for a move-in-ready, voucher-friendly home now? See <a href="/#homes">homes available now</a>. Caprate keeps its homes inspection-ready and schedules any repairs right away, so a passed inspection turns into keys without the wait.</p>
+<p class="note">This guide is general information, not legal advice. Inspection standards and procedures are set by HUD and the Housing Authority of Baltimore City and can change. For questions about your own inspection, contact your caseworker or the housing authority.</p>
+`,
+  faq: [
+    ["What does a Section 8 inspection check?", "It checks that the home is decent, safe, and sanitary: working heat, hot water, and electricity; smoke and carbon-monoxide detectors; windows and doors that open, close, and lock; a working stove and refrigerator; no leaks; and no serious hazards like exposed wiring, mold, pests, or peeling paint in older homes. It is not a judgment of how clean or new the home is."],
+    ["What is NSPIRE and how is it different from HQS?", "NSPIRE (National Standards for the Physical Inspection of Real Estate) is HUD's newer inspection standard, replacing the older HQS. For renters the goal is the same, a safe and working home, but NSPIRE puts more weight on the safety basics like working detectors, electrical safety, and fall and fire hazards."],
+    ["What fails a Section 8 inspection most often?", "Small, fixable things: missing or dead smoke and carbon-monoxide detectors, missing outlet covers or GFCI protection near water, windows that will not open or lock, leaking plumbing, a stove that does not work, and peeling paint in homes built before 1978."],
+    ["Do I have to fix anything for the inspection?", "No. Making the home pass is the landlord's job. If something fails, the housing authority tells the landlord what to fix, the landlord repairs it, and the home is re-checked. A failed item is routine and rarely means losing the home."],
+    ["How long does a voucher inspection take?", "Usually about 15 to 30 minutes. Being available to let the inspector in, and choosing a home that is already in good shape with a responsive landlord, are the best ways to keep it moving."],
   ],
 });
 
