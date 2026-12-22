@@ -44,7 +44,7 @@ export const PAGES = [
 <p>With a Housing Choice Voucher, you generally pay about 30% of your adjusted income toward rent and utilities, and the program pays the rest to the landlord. The housing authority calculates your exact share and confirms the rent is reasonable for the area. Read the full <a href="/voucher-guide.html">voucher holder's guide</a> for more.</p>
 
 <h2>Payment standards and how much rent a voucher covers</h2>
-<p>Each year the housing authority sets <strong>payment standards</strong>, the maximum amount it will use to calculate assistance, based on the number of bedrooms and HUD's Fair Market Rents for the Baltimore area. A home can rent for more or less than the payment standard, but the standard, together with your income, is what sets your share. When a home's rent and utilities land within the standard and pass the reasonableness check, the voucher works smoothly. We set the rents on our homes with those standards in mind, which is a large part of why our homes move through approval without back-and-forth.</p>
+<p>Each year the housing authority sets <strong>payment standards</strong>, the maximum amount it will use to calculate assistance, based on the number of bedrooms and HUD's Fair Market Rents for the Baltimore area. A home can rent for more or less than the payment standard, but the standard, together with your income, is what sets your share. When a home's rent and utilities land within the standard and pass the reasonableness check, the voucher works smoothly. We set the rents on our homes with those standards in mind, which is a large part of why our homes move through approval without back-and-forth. For the full math, with worked examples, see <a href="/section-8-rent-share-baltimore.html">how much rent your voucher covers</a>.</p>
 
 <h2>Finding Section 8 rentals in Baltimore</h2>
 <p>Voucher-friendly homes in Baltimore turn over week to week, so the best approach is to check current availability often and act quickly when something fits. Our <a href="/#homes">available homes</a> list is updated as units come and go, and you can also filter by <a href="/#homes">neighborhood</a> to focus your search where you want to live. For a plain-language walk through choosing an area, see our <a href="/baltimore-neighborhoods-for-voucher-holders.html">Baltimore neighborhood guide for voucher holders</a>.</p>
@@ -81,7 +81,7 @@ export const PAGES = [
 <p>HUD-VASH (HUD–Veterans Affairs Supportive Housing) pairs a rental voucher from the U.S. Department of Housing and Urban Development with case management and supportive services from the VA. The voucher is administered by the local public housing authority and works much like a Housing Choice Voucher. The VA case manager supports the veteran before and after move-in.</p>
 
 <h2>How much does HUD-VASH pay for rent?</h2>
-<p>A HUD-VASH voucher works like a Housing Choice Voucher on the money side. The veteran generally pays about 30% of their adjusted income toward rent and utilities, and the voucher covers the rest, up to the housing authority's payment standard for that bedroom size. There is no separate HUD-VASH rent amount; it follows the same payment standards and rent-reasonableness rules as Section 8 in the Baltimore area. The exact split is set by the housing authority based on the veteran's income and the home's rent.</p>
+<p>A HUD-VASH voucher works like a Housing Choice Voucher on the money side. The veteran generally pays about 30% of their adjusted income toward rent and utilities, and the voucher covers the rest, up to the housing authority's payment standard for that bedroom size. There is no separate HUD-VASH rent amount; it follows the same payment standards and rent-reasonableness rules as Section 8 in the Baltimore area. The exact split is set by the housing authority based on the veteran's income and the home's rent. Our guide to <a href="/section-8-rent-share-baltimore.html">how much rent a voucher covers</a> walks through the math.</p>
 
 <h2>Finding HUD-VASH homes: our current list</h2>
 <p>There is no single public "HUD-VASH housing list," because voucher-friendly homes come from many landlords and change constantly. What we can offer is our own current, unit-by-unit list of homes that accept HUD-VASH, which we keep up to date and send to VA case managers on request. See <a href="/#homes">homes available now</a>, or ask us for the current list by bedroom size.</p>
@@ -388,6 +388,69 @@ PAGES.push({
   ],
 });
 
+// ---- Guide: how much rent a voucher covers (payment standard and rent share) ----
+PAGES.push({
+  slug: "section-8-rent-share-baltimore",
+  nav: "Your rent share",
+  title: "How Much Rent Does Section 8 Cover in Baltimore? | Caprate",
+  h1: "How much rent will my Section 8 voucher cover in Baltimore?",
+  description: "How your Section 8 or HUD-VASH rent share is figured in Baltimore City: the payment standard, utility allowance, the 30% and 40% rules, and two worked examples.",
+  kicker: "Understanding your rent share",
+  lede: "There is no single \"Section 8 rent limit.\" What your voucher covers depends on three numbers: the payment standard, the home's rent plus utilities, and your income. Here is how they fit together.",
+  body: `
+<p>"How much rent can I get with my voucher?" is one of the first questions people ask when they start a housing search, and one of the hardest to get a straight answer to. The reason is that the answer is not one number. It depends on your income, the size of your voucher, the neighborhood, and which utilities you pay. Once you know how the pieces fit, you can look at any listing and quickly tell whether it is likely to work.</p>
+<p>This guide applies to Housing Choice Vouchers (Section 8) from the Housing Authority of Baltimore City (HABC). HUD-VASH vouchers for veterans follow the same rent rules.</p>
+
+<h2>The three numbers that decide your rent share</h2>
+<ul class="checks">
+  <li><strong>The payment standard.</strong> The most the housing authority will use to figure its payment for a home of your voucher size. It is set by the housing authority and can differ by bedroom size and by area of the city.</li>
+  <li><strong>The gross rent.</strong> The rent the landlord charges plus a utility allowance for any utilities you pay yourself, such as gas or electric. The housing authority publishes its own allowance amounts; your caseworker can tell you the figure for a given home.</li>
+  <li><strong>Your income.</strong> Your share is based on your adjusted monthly income, which is your income after deductions the program allows. In most cases your share starts at about 30% of that amount.</li>
+</ul>
+
+<h2>How the math works</h2>
+<p><strong>If the gross rent is at or below the payment standard,</strong> you generally pay about 30% of your adjusted monthly income toward rent and utilities combined, and the housing authority pays the rest of the rent directly to the landlord. If you pay some utilities yourself, part of your 30% goes to the utility company and the rest goes to the landlord.</p>
+<p><strong>If the gross rent is above the payment standard,</strong> you pay your 30% plus the difference. The housing authority's payment does not grow to cover a higher rent, so every dollar over the payment standard comes from you.</p>
+<p><strong>The 40% rule at your first move-in.</strong> Under federal rules, when you first lease a home with your voucher and the gross rent is above the payment standard, your share cannot be more than 40% of your adjusted monthly income. If it would be, the housing authority cannot approve the home at that rent. This check applies at the start of a new lease, so ask your caseworker how it applies to your voucher if a home is close to the line.</p>
+
+<h2>Two examples</h2>
+<p>These use round numbers to show the math. They are <strong>not</strong> HABC's actual payment standards or utility allowances.</p>
+<p>Say your adjusted monthly income is $1,500, so 30% is $450 and 40% is $600. Say the payment standard for your voucher size is $1,800.</p>
+<ol class="steps">
+  <li><strong>A home within the payment standard.</strong> The rent is $1,650 and you pay gas and electric, with a $150 utility allowance. Gross rent is $1,800, right at the payment standard. Your share is $450: about $150 goes to utilities and $300 to the landlord. The housing authority pays the landlord $1,350.</li>
+  <li><strong>A home above the payment standard.</strong> The rent is $1,900 with the same $150 allowance, so gross rent is $2,050, which is $250 over the payment standard. Your share would be $450 plus $250, or $700. That is more than $600, the 40% limit, so this home could not be approved at that rent for a first lease.</li>
+</ol>
+
+<h2>What is different in Baltimore City</h2>
+<p>HABC is a Moving to Work agency, which gives it more flexibility than most housing authorities in setting payment standards. Its plan sets payment standards by rental submarket within the city, and allows them to go above the usual federal range, up to 135% of HUD's Fair Market Rent, in some areas. In practice, that means the same voucher can cover a higher rent in one neighborhood than in another.</p>
+<p>So before you rule a home in or out, find out the payment standard for that address and your voucher size. Your caseworker can tell you, and HABC offers a rent estimate tool based on its payment standards and submarkets. Our <a href="/baltimore-neighborhoods-for-voucher-holders.html">neighborhood guide</a> covers the areas where we rent.</p>
+
+<h2>Other things that affect what your voucher covers</h2>
+<ul class="checks">
+  <li><strong>Voucher size versus home size.</strong> The payment standard used is the lower of the one for your voucher's bedroom size and the one for the home's bedroom size. Renting a home with more bedrooms than your voucher usually does not raise the amount the housing authority will pay.</li>
+  <li><strong>Rent reasonableness.</strong> Separately from your share, the housing authority checks that the rent is reasonable compared with similar homes nearby. A rent can be within the payment standard and still need to come down if it is out of line with the area.</li>
+  <li><strong>Utilities included or not.</strong> Two homes with the same rent can cost you different amounts depending on which utilities you pay. Always ask which utilities are included.</li>
+</ul>
+
+<h2>After you move in</h2>
+<p>Your share is not fixed forever. It is recalculated at your yearly recertification and can change between recertifications if you report a change in income or household. If your income goes down, report it to the housing authority right away so your share can be reviewed.</p>
+<p>You should also never pay more than the share the housing authority sets. A landlord who asks for extra rent "on the side," beyond the approved amount, is breaking program rules. Caprate charges no extra fees to voucher holders.</p>
+
+<h2>How Caprate prices its homes</h2>
+<p>We set rents with the payment standard and rent reasonableness review in mind, so a home that fits your voucher size is less likely to stall over rent. We complete the landlord's part of the <a href="/rfta-process-baltimore.html">RFTA</a> promptly and keep homes ready for <a href="/section-8-inspection-baltimore.html">inspection</a>. Caprate accepts Housing Choice Vouchers, including HABC vouchers, and HUD-VASH vouchers. See how we work with <a href="/section-8-housing-baltimore.html">Section 8</a> and <a href="/hud-vash-housing-baltimore.html">HUD-VASH</a>.</p>
+
+<p>Ready to look? See <a href="/#homes">homes available now</a>, or read the <a href="/voucher-guide.html">voucher holder's guide</a> to get your paperwork ready before you apply.</p>
+<p class="note">This guide is general information, not legal or financial advice. Payment standards, utility allowances and rent rules are set by HUD and the Housing Authority of Baltimore City and change over time. For the numbers that apply to your voucher, contact your caseworker or the housing authority.</p>
+`,
+  faq: [
+    ["How much rent will a Section 8 voucher pay in Baltimore?", "There is no single limit. The housing authority uses a payment standard that depends on your voucher's bedroom size and the area of the city. If the rent plus your utility allowance is at or below the payment standard, you generally pay about 30% of your adjusted monthly income and the housing authority pays the rest."],
+    ["What happens if the rent is higher than the payment standard?", "You pay your usual share plus the amount over the payment standard. When you first lease a home with your voucher, your total share cannot be more than 40% of your adjusted monthly income, so a home too far above the payment standard cannot be approved at that rent."],
+    ["Are payment standards the same everywhere in Baltimore City?", "No. The Housing Authority of Baltimore City sets payment standards by rental submarket, so the same voucher can cover a higher rent in some neighborhoods than in others. Ask your caseworker for the payment standard for a specific address."],
+    ["Do utilities count toward my voucher?", "Yes. The housing authority adds a utility allowance for any utilities you pay yourself to the rent, and compares that total to the payment standard. Part of your share goes to those utility bills."],
+    ["Does HUD-VASH use the same rent rules?", "Yes. HUD-VASH vouchers follow the same Housing Choice Voucher rent rules, including the payment standard, the utility allowance and the 40% check at first move-in."],
+  ],
+});
+
 // ---- Article: neighborhood guide for voucher holders ----
 PAGES.push({
   slug: "baltimore-neighborhoods-for-voucher-holders",
@@ -482,7 +545,8 @@ export const GUIDE = {
 <p>With a Housing Choice Voucher, you generally pay about <strong>30% of your adjusted income</strong> toward rent and utilities, and the program pays the rest.</p>
 <ul><li>The housing authority calculates your exact share from your income and allowed deductions.</li>
 <li>If your income drops, report it. Your share can be recalculated.</li>
-<li>The unit's total rent must be reasonable for the area, which the housing authority checks.</li></ul>`],
+<li>The unit's total rent must be reasonable for the area, which the housing authority checks.</li></ul>
+<p>See <a href="/section-8-rent-share-baltimore.html">how much rent your voucher covers</a> for the payment standard, the 40% rule and worked examples.</p>`],
   ],
   footnote: "Found a home? See <a href=\"/section-8-move-in-process-baltimore.html\">what happens next, from RFTA to keys</a>. This guide is general information. For the details of your voucher, your case manager or the Housing Authority of Baltimore City (HABC) has the final word.",
 };
