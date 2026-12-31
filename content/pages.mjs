@@ -451,6 +451,72 @@ PAGES.push({
   ],
 });
 
+// ---- Article: January 2027 availability roundup ----
+PAGES.push({
+  slug: "baltimore-voucher-rentals-january-2027",
+  nav: "January 2027 homes",
+  title: "Section 8 Rentals in Baltimore City: January 2027 | Caprate",
+  h1: "Voucher-friendly homes in Baltimore City for January 2027",
+  description: "18 Caprate homes across Baltimore City for the new year: 10 available now, 8 coming soon. Section 8 and HUD-VASH accepted, no extra fees for voucher holders.",
+  kicker: "New for the new year",
+  lede: "We start 2027 with 18 homes across eight Baltimore City neighborhoods: 10 ready now and 8 finishing turnover. Every one accepts Housing Choice Vouchers and HUD-VASH.",
+  body: `
+<p>If a voucher search is on your list for the new year, here is what Caprate has open as of our December 29, 2026 update. This is our largest list in months, with renovated rowhomes that have their own front door and apartments in small buildings, from northwest Baltimore down to the southwest side of the city.</p>
+<p>Homes rent quickly, so the <a href="/#homes">live list of available homes</a> is always the most current. Each home below links to its own page with details and a showing request.</p>
+
+<h2>Available now: 10 homes</h2>
+<h3>Rowhomes with your own front door</h3>
+<ul class="checks">
+  <li><a href="/homes/1641-n-spring-st.html">1641 N Spring St</a>: 3 bedrooms, 1.5 baths, <a href="/neighborhoods/oliver.html">Oliver</a> 21213. Near Johns Hopkins Hospital.</li>
+  <li><a href="/homes/2614-cole-st.html">2614 Cole St</a>: 3 bedrooms, 1 bath, <a href="/neighborhoods/mill-hill.html">Mill Hill</a> 21223. Near Carroll Park.</li>
+  <li><a href="/homes/4808-wilern-ave.html">4808 Wilern Ave</a>: 3 bedrooms, 1.5 baths, <a href="/neighborhoods/central-park-heights.html">Central Park Heights</a> 21215. Near Sinai Hospital and Pimlico.</li>
+  <li><a href="/homes/5111-linden-heights-ave.html">5111 Linden Heights Ave</a>: 3 bedrooms, 2 baths, <a href="/neighborhoods/arlington.html">Arlington</a> 21215. Near Reisterstown Road shops.</li>
+</ul>
+<h3>Apartments</h3>
+<ul class="checks">
+  <li><a href="/homes/2905-garrison-blvd-b.html">2905 Garrison Blvd, Unit B</a>, <a href="/homes/2922-garrison-blvd-b.html">2922 Garrison Blvd, Unit B</a> and <a href="/homes/2960-garrison-blvd-a.html">2960 Garrison Blvd, Unit A</a>: 2 bedrooms, 1 bath each, <a href="/neighborhoods/garwyn-oaks.html">Garwyn Oaks</a> 21216.</li>
+  <li><a href="/homes/2927-allendale-rd-a.html">2927 Allendale Rd, Unit A</a> and <a href="/homes/2937-allendale-rd-b.html">2937 Allendale Rd, Unit B</a>: 2 bedrooms, 1 bath each, Garwyn Oaks 21216.</li>
+  <li><a href="/homes/3514-clifton-ave-4.html">3514 Clifton Ave, Unit 4</a>: 2 bedrooms, 1 bath in a small multi-unit building, <a href="/neighborhoods/walbrook.html">Walbrook</a> 21216.</li>
+</ul>
+<p>The Garrison Boulevard and Allendale Road apartments are a short ride from the Mondawmin Metro Subway station, with MTA bus lines 91, 15, M2 and B on Garrison and Liberty Heights.</p>
+
+<h2>Coming soon: 8 homes</h2>
+<p>These homes are finishing turnover. You can ask about them now, and we will let you know when each is ready to show.</p>
+<ul class="checks">
+  <li><a href="/homes/1336-carroll-st.html">1336 Carroll St</a>: 2 bedrooms, 2 baths, rowhome, <a href="/neighborhoods/washington-village.html">Washington Village</a> 21230. Near Carroll Park and the B&amp;O Railroad Museum.</li>
+  <li><a href="/homes/1949-griffis-ave.html">1949 Griffis Ave</a>: 2 bedrooms, 2 baths, rowhome, <a href="/neighborhoods/morrell-park.html">Morrell Park</a> 21230. Quick access to I-95.</li>
+  <li><a href="/homes/2910-garrison-blvd-5b.html">2910 Garrison Blvd, Unit 5B</a> and <a href="/homes/2920-garrison-blvd-t.html">2920 Garrison Blvd, Unit T</a>: 2 bedrooms, 1 bath each, Garwyn Oaks.</li>
+  <li><a href="/homes/2923-allendale-rd-a.html">2923 Allendale Rd, Unit A</a>, <a href="/homes/2937-allendale-rd-t.html">2937 Allendale Rd, Unit T</a>, <a href="/homes/2941-allendale-rd-a.html">2941 Allendale Rd, Unit A</a> and <a href="/homes/2947-allendale-rd-a.html">2947 Allendale Rd, Unit A</a>: 2 bedrooms, 1 bath each, Garwyn Oaks.</li>
+</ul>
+
+<h2>Four new neighborhoods on our list</h2>
+<p>This update adds homes in four parts of the city we have not listed before. Each has its own page describing transit and nearby landmarks:</p>
+<ul class="checks">
+  <li><a href="/neighborhoods/oliver.html">Oliver</a>, east Baltimore, near the Johns Hopkins Hospital campus with buses on North Avenue and Broadway.</li>
+  <li><a href="/neighborhoods/mill-hill.html">Mill Hill</a>, southwest Baltimore, beside Carroll Park and the Gwynns Falls Trail.</li>
+  <li><a href="/neighborhoods/washington-village.html">Washington Village</a> (Pigtown), just southwest of downtown, near the stadiums and the B&amp;O Railroad Museum.</li>
+  <li><a href="/neighborhoods/morrell-park.html">Morrell Park</a>, southwest Baltimore, with quick access to I-95, I-695 and Route 295.</li>
+</ul>
+<p>Our <a href="/baltimore-neighborhoods-for-voucher-holders.html">neighborhood guide</a> compares every area where we rent.</p>
+
+<h2>Renting with a voucher at Caprate</h2>
+<p>We accept Housing Choice Vouchers (Section 8), including vouchers from the Housing Authority of Baltimore City, and HUD-VASH vouchers. There are no extra fees for voucher holders. When you find a home, we complete the landlord's part of the <a href="/rfta-process-baltimore.html">RFTA</a> promptly, keep homes ready for <a href="/section-8-inspection-baltimore.html">inspection</a>, and work directly with case managers.</p>
+<ol class="steps">
+  <li><strong>Pick a home.</strong> Open any home above or browse the <a href="/#homes">full list</a>.</li>
+  <li><strong>Request a showing.</strong> Call or text (410) 415-3142, or email leasing@capratepropertymgmt.com.</li>
+  <li><strong>Get your paperwork ready.</strong> The <a href="/voucher-guide.html">voucher holder's guide</a> lists what to have on hand, and the <a href="/section-8-move-in-process-baltimore.html">move-in guide</a> walks through every step to keys.</li>
+</ol>
+<p>Case managers and agencies can refer clients through our <a href="/homeless-services-partners.html">agency partners page</a>.</p>
+<p class="note">Availability as of December 29, 2026. Homes rent and new homes are added often, so check the <a href="/#homes">live list</a> before you call. All information is believed accurate but is not guaranteed. Equal Housing Opportunity.</p>
+`,
+  faq: [
+    ["How many Caprate homes are available in January 2027?", "As of December 29, 2026, Caprate has 18 homes in Baltimore City: 10 available now and 8 coming soon as they finish turnover. Check the live list on our home page for the latest."],
+    ["Do these homes accept Section 8 and HUD-VASH?", "Yes. Every Caprate home accepts Housing Choice Vouchers (Section 8), including Housing Authority of Baltimore City vouchers, and HUD-VASH vouchers. There are no extra fees for voucher holders."],
+    ["Which neighborhoods are the homes in?", "Garwyn Oaks, Walbrook, Arlington and Central Park Heights in northwest Baltimore; Oliver in east Baltimore; and Mill Hill, Morrell Park and Washington Village in southwest and south Baltimore."],
+    ["Can I ask about a home marked coming soon?", "Yes. Call, text or email us about any coming-soon home and we will tell you when it is ready to show."],
+  ],
+});
+
 // ---- Article: neighborhood guide for voucher holders ----
 PAGES.push({
   slug: "baltimore-neighborhoods-for-voucher-holders",
@@ -668,5 +734,41 @@ export const NEIGHBORHOODS = [
     ],
     getAround: ["MTA buses on York Road and Greenmount Avenue", "Direct bus service to Towson and downtown", "Access to the Jones Falls Expressway"],
     landmarks: ["Loyola University Maryland", "York Road shops", "Johns Hopkins Homewood campus"],
+  },
+  {
+    name: "Washington Village", zip: "21230", area: "South Baltimore",
+    about: [
+      "Washington Village, long known locally as Pigtown, sits just southwest of downtown Baltimore along Washington Boulevard, with blocks of brick rowhomes on streets such as Carroll Street.",
+      "Downtown, the stadiums and the Inner Harbor are a short ride away, and CityLink bus routes run nearby. Carroll Park borders the neighborhood to the west.",
+    ],
+    getAround: ["CityLink bus routes nearby", "Light RailLink at Camden Yards", "Quick access to I-95 and I-395"],
+    landmarks: ["Carroll Park", "B&O Railroad Museum", "M&T Bank Stadium"],
+  },
+  {
+    name: "Oliver", zip: "21213", area: "East Baltimore",
+    about: [
+      "Oliver is an east Baltimore neighborhood north of the Johns Hopkins Hospital campus, made up mostly of brick rowhomes on streets such as North Spring Street.",
+      "East North Avenue and Broadway carry MTA bus service across the city and toward downtown, and the Johns Hopkins medical campus is close by.",
+    ],
+    getAround: ["MTA buses on North Avenue and Broadway", "Short ride to the Johns Hopkins Metro Subway station", "Access to I-83 and downtown"],
+    landmarks: ["Johns Hopkins Hospital", "Madison Square Park", "East North Avenue"],
+  },
+  {
+    name: "Morrell Park", zip: "21230", area: "Southwest Baltimore",
+    about: [
+      "Morrell Park is a southwest Baltimore neighborhood of brick rowhomes and porch-front houses on streets such as Griffis Avenue, near Washington Boulevard.",
+      "It has quick highway access to I-95, I-695 and Route 295, and downtown Baltimore is a short drive away. Carroll Park Golf Course and several small parks are close by.",
+    ],
+    getAround: ["MTA buses on Washington Boulevard", "Quick access to I-95, I-695 and Route 295", "Short drive to downtown"],
+    landmarks: ["Carroll Park Golf Course", "Morrell Park", "Washington Boulevard"],
+  },
+  {
+    name: "Mill Hill", zip: "21223", area: "Southwest Baltimore",
+    about: [
+      "Mill Hill is a southwest Baltimore neighborhood of brick rowhomes on streets such as Cole Street, west of Carroll Park.",
+      "Wilkens Avenue and Frederick Avenue carry MTA bus service toward downtown, and the Gwynns Falls Trail and Carroll Park are close by.",
+    ],
+    getAround: ["MTA buses on Wilkens and Frederick Avenues", "Short drive to downtown", "Access to I-95"],
+    landmarks: ["Carroll Park", "Gwynns Falls Trail", "Wilkens Avenue"],
   },
 ];
